@@ -2,6 +2,7 @@
 
 import { Instagram, Facebook, Phone } from "lucide-react";
 import { site } from "@/lib/site";
+import DevartLine from "./DevartLine";
 
 export default function Footer() {
   return (
@@ -67,6 +68,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} Auto Llamarist Luani. Të gjitha të drejtat e rezervuara.</p>
           <p>Punuar me përkushtim · Prishtinë, Kosovë</p>
         </div>
+        <div className="mt-5 text-center text-[13px] text-cream sm:text-left"><DevartLine heart="#ff6b4a" dot="#4f86ea" /></div>
       </div>
     </footer>
   );
